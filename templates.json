@@ -1,0 +1,1556 @@
+{
+ "version": 1,
+ "templates": [
+  {
+   "id": "pop-title",
+   "icon": "💥",
+   "trigger": "drop",
+   "durationBeats": 6,
+   "names": {
+    "en": "Pop Title",
+    "tr": "Pop Başlık",
+    "fr": "Titre Pop",
+    "de": "Pop-Titel",
+    "ru": "Поп-заголовок",
+    "ar": "عنوان منبثق",
+    "it": "Titolo Pop",
+    "pt": "Título Pop",
+    "zh": "弹出标题",
+    "ja": "ポップタイトル"
+   },
+   "layers": [
+    {
+     "type": "ring",
+     "size": 0.3,
+     "stroke": 0.012,
+     "color": "#FF6B4A",
+     "keys": {
+      "scale": [
+       [
+        0,
+        0.3
+       ],
+       [
+        0.35,
+        1.5,
+        "out"
+       ]
+      ],
+      "opacity": [
+       [
+        0,
+        0.9
+       ],
+       [
+        0.35,
+        0,
+        "in"
+       ]
+      ]
+     }
+    },
+    {
+     "type": "text",
+     "text": "{text}",
+     "font": "heavy",
+     "caps": true,
+     "size": 0.11,
+     "color": "#FFF5E6",
+     "keys": {
+      "scale": [
+       [
+        0,
+        1.7
+       ],
+       [
+        0.12,
+        1,
+        "back"
+       ],
+       [
+        0.85,
+        1
+       ],
+       [
+        1,
+        0.9,
+        "in"
+       ]
+      ],
+      "opacity": [
+       [
+        0,
+        0
+       ],
+       [
+        0.08,
+        1,
+        "out"
+       ],
+       [
+        0.82,
+        1
+       ],
+       [
+        1,
+        0,
+        "in"
+       ]
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "id": "intro-card",
+   "icon": "🎬",
+   "trigger": "intro",
+   "durationBeats": 8,
+   "names": {
+    "en": "Intro Card",
+    "tr": "Açılış Kartı",
+    "fr": "Carte d'intro",
+    "de": "Intro-Karte",
+    "ru": "Заставка",
+    "ar": "بطاقة البداية",
+    "it": "Scheda Intro",
+    "pt": "Cartão de Abertura",
+    "zh": "开场卡片",
+    "ja": "イントロカード"
+   },
+   "layers": [
+    {
+     "type": "text",
+     "text": "{title}",
+     "font": "bold",
+     "size": 0.085,
+     "y": 0.44,
+     "color": "#FFFFFF",
+     "keys": {
+      "dy": [
+       [
+        0,
+        0.05
+       ],
+       [
+        0.18,
+        0,
+        "out"
+       ]
+      ],
+      "opacity": [
+       [
+        0,
+        0
+       ],
+       [
+        0.08,
+        1,
+        "out"
+       ],
+       [
+        0.82,
+        1
+       ],
+       [
+        1,
+        0,
+        "in"
+       ]
+      ]
+     }
+    },
+    {
+     "type": "bar",
+     "size": 0.22,
+     "stroke": 0.008,
+     "y": 0.51,
+     "color": "#FF6B4A",
+     "keys": {
+      "trim": [
+       [
+        0.08,
+        0
+       ],
+       [
+        0.32,
+        1,
+        "out"
+       ]
+      ],
+      "opacity": [
+       [
+        0,
+        0
+       ],
+       [
+        0.08,
+        1,
+        "out"
+       ],
+       [
+        0.82,
+        1
+       ],
+       [
+        1,
+        0,
+        "in"
+       ]
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "id": "beat-ring",
+   "icon": "⭕️",
+   "trigger": "strong",
+   "durationBeats": 1,
+   "maxRepeats": 24,
+   "names": {
+    "en": "Beat Ring",
+    "tr": "Beat Halkası",
+    "fr": "Anneau Beat",
+    "de": "Beat-Ring",
+    "ru": "Бит-кольцо",
+    "ar": "حلقة الإيقاع",
+    "it": "Anello Beat",
+    "pt": "Anel de Batida",
+    "zh": "节拍光环",
+    "ja": "ビートリング"
+   },
+   "layers": [
+    {
+     "type": "ring",
+     "size": 0.34,
+     "stroke": 0.01,
+     "color": "#FFFFFF",
+     "keys": {
+      "scale": [
+       [
+        0,
+        0.35
+       ],
+       [
+        1,
+        1.25,
+        "out"
+       ]
+      ],
+      "opacity": [
+       [
+        0,
+        0.85
+       ],
+       [
+        1,
+        0,
+        "in"
+       ]
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "id": "burst",
+   "icon": "✴️",
+   "trigger": "strong",
+   "durationBeats": 1,
+   "every": 2,
+   "maxRepeats": 16,
+   "names": {
+    "en": "Burst",
+    "tr": "Patlama",
+    "fr": "Explosion",
+    "de": "Burst",
+    "ru": "Вспышка",
+    "ar": "انفجار",
+    "it": "Esplosione",
+    "pt": "Explosão",
+    "zh": "爆发",
+    "ja": "バースト"
+   },
+   "layers": [
+    {
+     "type": "burst",
+     "size": 0.3,
+     "stroke": 0.012,
+     "count": 14,
+     "color": "#FFC24A",
+     "keys": {
+      "spread": [
+       [
+        0,
+        0.6
+       ],
+       [
+        1,
+        1.25,
+        "out"
+       ]
+      ],
+      "trim": [
+       [
+        0,
+        1
+       ],
+       [
+        1,
+        0,
+        "in"
+       ]
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "id": "flash-frame",
+   "icon": "🔲",
+   "trigger": "downbeats",
+   "durationBeats": 1,
+   "maxRepeats": 20,
+   "names": {
+    "en": "Flash Frame",
+    "tr": "Flaş Çerçeve",
+    "fr": "Cadre Flash",
+    "de": "Blitz-Rahmen",
+    "ru": "Вспышка-рамка",
+    "ar": "إطار وميض",
+    "it": "Cornice Flash",
+    "pt": "Moldura Flash",
+    "zh": "闪光边框",
+    "ja": "フラッシュ枠"
+   },
+   "layers": [
+    {
+     "type": "frame",
+     "size": 0.035,
+     "stroke": 0.012,
+     "color": "#FFFFFF",
+     "keys": {
+      "opacity": [
+       [
+        0,
+        1
+       ],
+       [
+        1,
+        0,
+        "in"
+       ]
+      ],
+      "scale": [
+       [
+        0,
+        1.04
+       ],
+       [
+        1,
+        1,
+        "out"
+       ]
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "id": "sparkles",
+   "icon": "✨",
+   "trigger": "downbeats",
+   "durationBeats": 2,
+   "every": 2,
+   "maxRepeats": 10,
+   "names": {
+    "en": "Sparkles",
+    "tr": "Işıltı",
+    "fr": "Étincelles",
+    "de": "Funkeln",
+    "ru": "Искры",
+    "ar": "بريق",
+    "it": "Scintille",
+    "pt": "Brilhos",
+    "zh": "闪耀",
+    "ja": "キラキラ"
+   },
+   "layers": [
+    {
+     "type": "sparkle",
+     "size": 0.06,
+     "x": 0.22,
+     "y": 0.24,
+     "color": "#FFF2C4",
+     "glow": true,
+     "color2": "#FFC24A",
+     "keys": {
+      "scale": [
+       [
+        0,
+        0
+       ],
+       [
+        0.3,
+        1.1,
+        "back"
+       ],
+       [
+        1,
+        0,
+        "in"
+       ]
+      ],
+      "rotation": [
+       [
+        0,
+        0
+       ],
+       [
+        1,
+        90
+       ]
+      ]
+     }
+    },
+    {
+     "type": "sparkle",
+     "size": 0.045,
+     "x": 0.8,
+     "y": 0.34,
+     "color": "#FFFFFF",
+     "glow": true,
+     "color2": "#8FB8FF",
+     "keys": {
+      "scale": [
+       [
+        0.15,
+        0
+       ],
+       [
+        0.45,
+        1,
+        "back"
+       ],
+       [
+        1,
+        0,
+        "in"
+       ]
+      ],
+      "rotation": [
+       [
+        0,
+        0
+       ],
+       [
+        1,
+        -90
+       ]
+      ]
+     }
+    },
+    {
+     "type": "sparkle",
+     "size": 0.05,
+     "x": 0.7,
+     "y": 0.72,
+     "color": "#FFE3F1",
+     "glow": true,
+     "color2": "#FF8FC8",
+     "keys": {
+      "scale": [
+       [
+        0.3,
+        0
+       ],
+       [
+        0.6,
+        1,
+        "back"
+       ],
+       [
+        1,
+        0,
+        "in"
+       ]
+      ],
+      "rotation": [
+       [
+        0,
+        0
+       ],
+       [
+        1,
+        90
+       ]
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "id": "fire-pop",
+   "icon": "🔥",
+   "trigger": "strong",
+   "durationBeats": 2,
+   "every": 4,
+   "maxRepeats": 6,
+   "names": {
+    "en": "Fire Pop",
+    "tr": "Ateş Pop",
+    "fr": "Pop de Feu",
+    "de": "Feuer-Pop",
+    "ru": "Огонь",
+    "ar": "نار",
+    "it": "Fuoco Pop",
+    "pt": "Fogo Pop",
+    "zh": "火焰弹出",
+    "ja": "ファイヤーポップ"
+   },
+   "layers": [
+    {
+     "type": "emoji",
+     "text": "🔥",
+     "size": 0.16,
+     "x": 0.78,
+     "y": 0.2,
+     "keys": {
+      "scale": [
+       [
+        0,
+        0
+       ],
+       [
+        0.2,
+        1.2,
+        "back"
+       ],
+       [
+        0.8,
+        1
+       ],
+       [
+        1,
+        0,
+        "in"
+       ]
+      ],
+      "rotation": [
+       [
+        0,
+        -15
+       ],
+       [
+        0.2,
+        8,
+        "out"
+       ],
+       [
+        1,
+        0
+       ]
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "id": "hearts",
+   "icon": "💖",
+   "premium": true,
+   "trigger": "downbeats",
+   "durationBeats": 4,
+   "every": 2,
+   "maxRepeats": 8,
+   "names": {
+    "en": "Hearts",
+    "tr": "Kalpler",
+    "fr": "Cœurs",
+    "de": "Herzen",
+    "ru": "Сердечки",
+    "ar": "قلوب",
+    "it": "Cuori",
+    "pt": "Corações",
+    "zh": "爱心",
+    "ja": "ハート"
+   },
+   "layers": [
+    {
+     "type": "emoji",
+     "text": "💖",
+     "size": 0.09,
+     "x": 0.2,
+     "y": 0.8,
+     "keys": {
+      "dy": [
+       [
+        0,
+        0
+       ],
+       [
+        1,
+        -0.45,
+        "out"
+       ]
+      ],
+      "opacity": [
+       [
+        0,
+        0
+       ],
+       [
+        0.1,
+        1
+       ],
+       [
+        0.7,
+        1
+       ],
+       [
+        1,
+        0
+       ]
+      ],
+      "scale": [
+       [
+        0,
+        0.6
+       ],
+       [
+        0.2,
+        1,
+        "back"
+       ]
+      ]
+     }
+    },
+    {
+     "type": "emoji",
+     "text": "💕",
+     "size": 0.07,
+     "x": 0.5,
+     "y": 0.86,
+     "keys": {
+      "dy": [
+       [
+        0.1,
+        0
+       ],
+       [
+        1,
+        -0.5,
+        "out"
+       ]
+      ],
+      "opacity": [
+       [
+        0.1,
+        0
+       ],
+       [
+        0.2,
+        1
+       ],
+       [
+        0.75,
+        1
+       ],
+       [
+        1,
+        0
+       ]
+      ],
+      "rotation": [
+       [
+        0,
+        -10
+       ],
+       [
+        1,
+        10
+       ]
+      ]
+     }
+    },
+    {
+     "type": "emoji",
+     "text": "❤️",
+     "size": 0.08,
+     "x": 0.8,
+     "y": 0.82,
+     "keys": {
+      "dy": [
+       [
+        0.05,
+        0
+       ],
+       [
+        1,
+        -0.42,
+        "out"
+       ]
+      ],
+      "opacity": [
+       [
+        0.05,
+        0
+       ],
+       [
+        0.15,
+        1
+       ],
+       [
+        0.7,
+        1
+       ],
+       [
+        1,
+        0
+       ]
+      ],
+      "scale": [
+       [
+        0,
+        0.6
+       ],
+       [
+        0.25,
+        1,
+        "back"
+       ]
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "id": "confetti",
+   "icon": "🎉",
+   "premium": true,
+   "trigger": "drop",
+   "durationBeats": 8,
+   "names": {
+    "en": "Confetti",
+    "tr": "Konfeti",
+    "fr": "Confettis",
+    "de": "Konfetti",
+    "ru": "Конфетти",
+    "ar": "قصاصات ملونة",
+    "it": "Coriandoli",
+    "pt": "Confete",
+    "zh": "彩纸",
+    "ja": "紙吹雪"
+   },
+   "layers": [
+    {
+     "type": "confetti",
+     "size": 0.03,
+     "count": 48,
+     "color": "#FF6B4A",
+     "color2": "#FFC24A",
+     "keys": {
+      "fall": [
+       [
+        0,
+        0
+       ],
+       [
+        1,
+        1
+       ]
+      ],
+      "opacity": [
+       [
+        0,
+        1
+       ],
+       [
+        0.85,
+        1
+       ],
+       [
+        1,
+        0
+       ]
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "id": "countdown",
+   "icon": "3️⃣",
+   "premium": true,
+   "trigger": "intro",
+   "durationBeats": 3,
+   "names": {
+    "en": "Countdown",
+    "tr": "Geri Sayım",
+    "fr": "Compte à rebours",
+    "de": "Countdown",
+    "ru": "Обратный отсчёт",
+    "ar": "عد تنازلي",
+    "it": "Conto alla rovescia",
+    "pt": "Contagem Regressiva",
+    "zh": "倒计时",
+    "ja": "カウントダウン"
+   },
+   "layers": [
+    {
+     "type": "text",
+     "text": "3",
+     "font": "heavy",
+     "size": 0.3,
+     "color": "#FFFFFF",
+     "keys": {
+      "opacity": [
+       [
+        0,
+        1
+       ],
+       [
+        0.33,
+        1
+       ],
+       [
+        0.331,
+        0
+       ]
+      ],
+      "scale": [
+       [
+        0,
+        1.6
+       ],
+       [
+        0.12,
+        1,
+        "back"
+       ]
+      ]
+     }
+    },
+    {
+     "type": "text",
+     "text": "2",
+     "font": "heavy",
+     "size": 0.3,
+     "color": "#FFC24A",
+     "keys": {
+      "opacity": [
+       [
+        0.33,
+        0
+       ],
+       [
+        0.331,
+        1
+       ],
+       [
+        0.66,
+        1
+       ],
+       [
+        0.661,
+        0
+       ]
+      ],
+      "scale": [
+       [
+        0.33,
+        1.6
+       ],
+       [
+        0.45,
+        1,
+        "back"
+       ]
+      ]
+     }
+    },
+    {
+     "type": "text",
+     "text": "1",
+     "font": "heavy",
+     "size": 0.3,
+     "color": "#FF6B4A",
+     "keys": {
+      "opacity": [
+       [
+        0.66,
+        0
+       ],
+       [
+        0.661,
+        1
+       ],
+       [
+        0.95,
+        1
+       ],
+       [
+        1,
+        0
+       ]
+      ],
+      "scale": [
+       [
+        0.66,
+        1.6
+       ],
+       [
+        0.78,
+        1,
+        "back"
+       ]
+      ]
+     }
+    },
+    {
+     "type": "ring",
+     "size": 0.25,
+     "stroke": 0.012,
+     "color": "#FFFFFF",
+     "keys": {
+      "trim": [
+       [
+        0,
+        0
+       ],
+       [
+        1,
+        1
+       ]
+      ],
+      "opacity": [
+       [
+        0,
+        0.8
+       ],
+       [
+        0.9,
+        0.8
+       ],
+       [
+        1,
+        0
+       ]
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "id": "glitch-title",
+   "icon": "📺",
+   "premium": true,
+   "trigger": "drop",
+   "durationBeats": 6,
+   "names": {
+    "en": "Glitch Title",
+    "tr": "Glitch Yazı",
+    "fr": "Titre Glitch",
+    "de": "Glitch-Titel",
+    "ru": "Глитч-титр",
+    "ar": "عنوان متقطع",
+    "it": "Titolo Glitch",
+    "pt": "Título Glitch",
+    "zh": "故障标题",
+    "ja": "グリッチタイトル"
+   },
+   "layers": [
+    {
+     "type": "text",
+     "text": "{text}",
+     "font": "heavy",
+     "caps": true,
+     "size": 0.1,
+     "color": "#00E5FF",
+     "shadow": false,
+     "keys": {
+      "dx": [
+       [
+        0,
+        -0.03
+       ],
+       [
+        0.05,
+        0.02
+       ],
+       [
+        0.1,
+        -0.012
+       ],
+       [
+        0.15,
+        0.006
+       ],
+       [
+        0.2,
+        0
+       ]
+      ],
+      "opacity": [
+       [
+        0,
+        0
+       ],
+       [
+        0.04,
+        0.9
+       ],
+       [
+        0.82,
+        0.9
+       ],
+       [
+        1,
+        0
+       ]
+      ]
+     }
+    },
+    {
+     "type": "text",
+     "text": "{text}",
+     "font": "heavy",
+     "caps": true,
+     "size": 0.1,
+     "color": "#FF2E88",
+     "shadow": false,
+     "keys": {
+      "dx": [
+       [
+        0,
+        0.03
+       ],
+       [
+        0.05,
+        -0.02
+       ],
+       [
+        0.1,
+        0.012
+       ],
+       [
+        0.15,
+        -0.006
+       ],
+       [
+        0.2,
+        0
+       ]
+      ],
+      "opacity": [
+       [
+        0,
+        0
+       ],
+       [
+        0.04,
+        0.9
+       ],
+       [
+        0.82,
+        0.9
+       ],
+       [
+        1,
+        0
+       ]
+      ]
+     }
+    },
+    {
+     "type": "text",
+     "text": "{text}",
+     "font": "heavy",
+     "caps": true,
+     "size": 0.1,
+     "color": "#FFFFFF",
+     "shadow": false,
+     "keys": {
+      "opacity": [
+       [
+        0,
+        0
+       ],
+       [
+        0.08,
+        1,
+        "out"
+       ],
+       [
+        0.82,
+        1
+       ],
+       [
+        1,
+        0,
+        "in"
+       ]
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "id": "neon-title",
+   "icon": "💡",
+   "premium": true,
+   "trigger": "drop",
+   "durationBeats": 6,
+   "names": {
+    "en": "Neon Title",
+    "tr": "Neon Yazı",
+    "fr": "Titre Néon",
+    "de": "Neon-Titel",
+    "ru": "Неоновый титр",
+    "ar": "عنوان نيون",
+    "it": "Titolo Neon",
+    "pt": "Título Neon",
+    "zh": "霓虹标题",
+    "ja": "ネオンタイトル"
+   },
+   "layers": [
+    {
+     "type": "text",
+     "text": "{text}",
+     "font": "rounded",
+     "size": 0.1,
+     "color": "#FFE6F6",
+     "glow": true,
+     "color2": "#FF2E88",
+     "keys": {
+      "opacity": [
+       [
+        0,
+        0
+       ],
+       [
+        0.05,
+        1
+       ],
+       [
+        0.08,
+        0.3
+       ],
+       [
+        0.11,
+        1
+       ],
+       [
+        0.85,
+        1
+       ],
+       [
+        1,
+        0
+       ]
+      ],
+      "scale": [
+       [
+        0,
+        0.92
+       ],
+       [
+        0.2,
+        1,
+        "out"
+       ]
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "id": "star-pop",
+   "icon": "⭐️",
+   "trigger": "downbeats",
+   "durationBeats": 2,
+   "every": 2,
+   "maxRepeats": 10,
+   "names": {
+    "en": "Star Pop",
+    "tr": "Yıldız Pop",
+    "fr": "Étoiles Pop",
+    "de": "Sterne-Pop",
+    "ru": "Звёзды",
+    "ar": "نجوم",
+    "it": "Stelle Pop",
+    "pt": "Estrelas Pop",
+    "zh": "星星弹出",
+    "ja": "スターポップ"
+   },
+   "layers": [
+    {
+     "type": "star",
+     "size": 0.07,
+     "x": 0.15,
+     "y": 0.15,
+     "color": "#FFC24A",
+     "keys": {
+      "scale": [
+       [
+        0,
+        0
+       ],
+       [
+        0.25,
+        1.15,
+        "back"
+       ],
+       [
+        1,
+        0,
+        "in"
+       ]
+      ],
+      "rotation": [
+       [
+        0,
+        0
+       ],
+       [
+        1,
+        72
+       ]
+      ]
+     }
+    },
+    {
+     "type": "star",
+     "size": 0.055,
+     "x": 0.85,
+     "y": 0.85,
+     "color": "#FF6B4A",
+     "keys": {
+      "scale": [
+       [
+        0.1,
+        0
+       ],
+       [
+        0.35,
+        1.15,
+        "back"
+       ],
+       [
+        1,
+        0,
+        "in"
+       ]
+      ],
+      "rotation": [
+       [
+        0,
+        0
+       ],
+       [
+        1,
+        -72
+       ]
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "id": "drop-shout",
+   "icon": "📣",
+   "trigger": "drop",
+   "durationBeats": 4,
+   "names": {
+    "en": "DROP!",
+    "tr": "DROP!",
+    "fr": "DROP!",
+    "de": "DROP!",
+    "ru": "DROP!",
+    "ar": "DROP!",
+    "it": "DROP!",
+    "pt": "DROP!",
+    "zh": "DROP!",
+    "ja": "DROP!"
+   },
+   "layers": [
+    {
+     "type": "flash",
+     "color": "#FFFFFF",
+     "keys": {
+      "opacity": [
+       [
+        0,
+        0.75
+       ],
+       [
+        0.15,
+        0,
+        "out"
+       ]
+      ]
+     }
+    },
+    {
+     "type": "text",
+     "text": "DROP!",
+     "font": "heavy",
+     "size": 0.2,
+     "color": "#FFFFFF",
+     "keys": {
+      "scale": [
+       [
+        0,
+        2.2
+       ],
+       [
+        0.15,
+        1,
+        "back"
+       ],
+       [
+        0.8,
+        1.05
+       ],
+       [
+        1,
+        1.3,
+        "in"
+       ]
+      ],
+      "rotation": [
+       [
+        0,
+        -8
+       ],
+       [
+        0.15,
+        4
+       ],
+       [
+        0.3,
+        -2
+       ],
+       [
+        0.45,
+        0
+       ]
+      ],
+      "opacity": [
+       [
+        0,
+        1
+       ],
+       [
+        0.8,
+        1
+       ],
+       [
+        1,
+        0,
+        "in"
+       ]
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "id": "lower-third",
+   "icon": "🏷️",
+   "premium": true,
+   "trigger": "intro",
+   "durationBeats": 10,
+   "names": {
+    "en": "Lower Third",
+    "tr": "Alt Bant",
+    "fr": "Bandeau",
+    "de": "Bauchbinde",
+    "ru": "Нижняя плашка",
+    "ar": "شريط سفلي",
+    "it": "Sottopancia",
+    "pt": "Tarja",
+    "zh": "下方字幕条",
+    "ja": "ローワーサード"
+   },
+   "layers": [
+    {
+     "type": "bar",
+     "size": 0.3,
+     "stroke": 0.09,
+     "x": 0.36,
+     "y": 0.82,
+     "color": "#FF6B4A",
+     "shadow": false,
+     "keys": {
+      "trim": [
+       [
+        0.04,
+        0
+       ],
+       [
+        0.16,
+        1,
+        "out"
+       ],
+       [
+        0.86,
+        1
+       ],
+       [
+        1,
+        0,
+        "in"
+       ]
+      ]
+     }
+    },
+    {
+     "type": "text",
+     "text": "{text}",
+     "font": "bold",
+     "size": 0.05,
+     "x": 0.36,
+     "y": 0.82,
+     "color": "#FFFFFF",
+     "shadow": false,
+     "keys": {
+      "opacity": [
+       [
+        0.12,
+        0
+       ],
+       [
+        0.2,
+        1
+       ],
+       [
+        0.84,
+        1
+       ],
+       [
+        0.9,
+        0
+       ]
+      ],
+      "dx": [
+       [
+        0.12,
+        -0.04
+       ],
+       [
+        0.22,
+        0,
+        "out"
+       ]
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "id": "outro-wave",
+   "icon": "👋",
+   "trigger": "outro",
+   "durationBeats": 6,
+   "names": {
+    "en": "Outro Wave",
+    "tr": "Kapanış",
+    "fr": "Fin",
+    "de": "Abspann",
+    "ru": "Финал",
+    "ar": "الختام",
+    "it": "Finale",
+    "pt": "Encerramento",
+    "zh": "结尾",
+    "ja": "エンディング"
+   },
+   "layers": [
+    {
+     "type": "emoji",
+     "text": "👋",
+     "size": 0.14,
+     "y": 0.42,
+     "keys": {
+      "rotation": [
+       [
+        0,
+        0
+       ],
+       [
+        0.15,
+        20
+       ],
+       [
+        0.3,
+        -15
+       ],
+       [
+        0.45,
+        15
+       ],
+       [
+        0.6,
+        0
+       ]
+      ],
+      "scale": [
+       [
+        0,
+        0
+       ],
+       [
+        0.15,
+        1,
+        "back"
+       ]
+      ],
+      "opacity": [
+       [
+        0,
+        1
+       ],
+       [
+        0.85,
+        1
+       ],
+       [
+        1,
+        0
+       ]
+      ]
+     }
+    },
+    {
+     "type": "text",
+     "text": "{text}",
+     "font": "bold",
+     "size": 0.06,
+     "y": 0.56,
+     "color": "#FFFFFF",
+     "keys": {
+      "opacity": [
+       [
+        0.1,
+        0
+       ],
+       [
+        0.25,
+        1
+       ],
+       [
+        0.85,
+        1
+       ],
+       [
+        1,
+        0
+       ]
+      ]
+     }
+    }
+   ]
+  }
+ ]
+}
