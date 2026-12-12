@@ -131,6 +131,20 @@
  ],
  "tracks": [
   {
+   "file": "golden-hour.mp3",
+   "title": "Golden Hour",
+   "categoryId": "afrobeat-amapiano",
+   "genre": "afrobeat-amapiano",
+   "duration": 196.8,
+   "artist": "vidas Özel",
+   "premium": false,
+   "tags": "afro house, amapiano, summer, travel, female vocal, 118 bpm, log drum",
+   "description": "Afro house / amapiano pop · 118 BPM · catchy female vocal, deep log drum, euphoric summer drop. vidas tanıtım klibinin şarkısı.",
+   "cover": "golden-hour.jpg",
+   "hosted": "pages",
+   "bundled": true
+  },
+  {
    "file": "make-it-move.mp3",
    "title": "Make It Move",
    "categoryId": "pop",
