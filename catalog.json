@@ -1,6 +1,6 @@
 {
  "version": 2,
- "updated": "2026-08-14",
+ "updated": "2026-12-12",
  "categories": [
   {
    "id": "afrobeat-amapiano",
@@ -130,6 +130,20 @@
   }
  ],
  "tracks": [
+  {
+   "file": "make-it-move.mp3",
+   "title": "Make It Move",
+   "categoryId": "pop",
+   "genre": "pop",
+   "duration": 124.8,
+   "artist": "vidas Özel",
+   "premium": false,
+   "tags": "dance pop, summer anthem, upbeat, female vocal, 124 bpm, drop",
+   "description": "Upbeat dance pop · 124 BPM · catchy female vocal, big euphoric drop chorus. vidas tanıtım klibinin şarkısı.",
+   "cover": "make-it-move.jpg",
+   "hosted": "pages",
+   "bundled": true
+  },
   {
    "file": "afrobeat-amapiano-01.mp3",
    "title": "Bacardi Floor Shake",
