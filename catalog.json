@@ -1,6 +1,6 @@
 {
  "version": 2,
- "updated": "2026-12-12",
+ "updated": "2026-12-13",
  "categories": [
   {
    "id": "afrobeat-amapiano",
@@ -131,6 +131,20 @@
  ],
  "tracks": [
   {
+   "file": "bizim-hikayemiz.mp3",
+   "title": "Bizim Hikâyemiz",
+   "categoryId": "t-rkiye",
+   "genre": "t-rkiye",
+   "duration": 166.8,
+   "artist": "vidas Özel",
+   "premium": false,
+   "tags": "akustik pop, aile, türkçe, düet, ukulele, ıslık, sıcak, 104 bpm",
+   "description": "Sıcak akustik pop · 104 BPM · Türkçe kadın-erkek düeti, ukulele, el çırpma, ıslık nakaratı. Aile videoları için. vidas tanıtım klibinin şarkısı.",
+   "cover": "bizim-hikayemiz.jpg",
+   "hosted": "pages",
+   "bundled": true
+  },
+  {
    "file": "golden-hour.mp3",
    "title": "Golden Hour",
    "categoryId": "afrobeat-amapiano",
@@ -138,8 +152,8 @@
    "duration": 196.8,
    "artist": "vidas Özel",
    "premium": false,
-   "tags": "afro house, amapiano, summer, travel, female vocal, 118 bpm, log drum",
-   "description": "Afro house / amapiano pop · 118 BPM · catchy female vocal, deep log drum, euphoric summer drop. vidas tanıtım klibinin şarkısı.",
+   "tags": "afro house, amapiano, instrumental, summer, travel, 118 bpm, log drum",
+   "description": "Afro house / amapiano · 118 BPM · enstrümantal; derin log drum, marimba, coşkulu yaz drop'u. vidas tanıtım klibinin müziği.",
    "cover": "golden-hour.jpg",
    "hosted": "pages",
    "bundled": true
