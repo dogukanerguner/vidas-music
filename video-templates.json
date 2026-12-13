@@ -176,8 +176,8 @@
           4
         ],
         "motionTemplates": [
-          "drop-shout",
           "fire-pop",
+          "flash-frame",
           "burst"
         ],
         "fade": true
