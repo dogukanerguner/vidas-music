@@ -1,0 +1,69 @@
+{
+  "version": 1,
+  "templates": [
+    {
+      "id": "make-it-move",
+      "title": "Make It Move",
+      "category": "music",
+      "song": { "file": "make-it-move.mp3", "title": "Make It Move", "hosted": "pages" },
+      "musicStart": 34.3184,
+      "length": 30,
+      "preview": "make-it-move.mp4",
+      "cover": "make-it-move.jpg",
+      "minVideos": 8,
+      "maxVideos": 20,
+      "premium": true,
+      "hints": ["motion", "faces", "wide"],
+      "text": "Make It Move",
+      "recipe": { "seed": 1101, "preset": "Enerji", "motionTemplates": ["pop-title", "beat-ring", "sparkles"], "fade": true }
+    },
+    {
+      "id": "golden-hour",
+      "title": "Golden Hour",
+      "category": "travel",
+      "song": { "file": "golden-hour.mp3", "title": "Golden Hour", "hosted": "pages" },
+      "musicStart": 140.0,
+      "length": 30,
+      "preview": "golden-hour.mp4",
+      "cover": "golden-hour.jpg",
+      "minVideos": 8,
+      "maxVideos": 20,
+      "premium": true,
+      "hints": ["golden", "wide", "motion"],
+      "text": "Golden Hour",
+      "recipe": { "seed": 2202, "preset": "Altın Saat", "motionTemplates": ["intro-card", "sparkles", "outro-wave"], "fade": true }
+    },
+    {
+      "id": "our-story",
+      "title": "Our Story",
+      "category": "family",
+      "song": { "file": "bizim-hikayemiz.mp3", "title": "Bizim Hikâyemiz", "hosted": "pages" },
+      "musicStart": 42.9,
+      "length": 30,
+      "preview": "our-story.mp4",
+      "cover": "our-story.jpg",
+      "minVideos": 8,
+      "maxVideos": 20,
+      "premium": true,
+      "hints": ["faces", "group", "details"],
+      "text": "Our Story",
+      "recipe": { "seed": 3303, "preset": "Sinematik", "look": "Altın Saat", "motionTemplates": ["intro-card", "hearts", "outro-wave"], "fade": true }
+    },
+    {
+      "id": "forever-starts-tonight",
+      "title": "Forever Starts Tonight",
+      "category": "wedding",
+      "song": { "file": "forever-starts-tonight.mp3", "title": "Forever Starts Tonight", "hosted": "pages" },
+      "musicStart": 85.733,
+      "length": 30,
+      "preview": "forever-starts-tonight.mp4",
+      "cover": "forever-starts-tonight.jpg",
+      "minVideos": 8,
+      "maxVideos": 20,
+      "premium": true,
+      "hints": ["faces", "details", "group"],
+      "text": "Forever Starts Tonight",
+      "recipe": { "seed": 4404, "preset": "Sinematik", "look": "Film", "motionTemplates": ["sparkles", "confetti", "outro-wave"], "fade": true }
+    }
+  ]
+}
