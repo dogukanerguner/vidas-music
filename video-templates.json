@@ -117,7 +117,7 @@
       "cover": "make-a-wish.jpg",
       "minVideos": 8,
       "maxVideos": 20,
-      "premium": true,
+      "premium": false,
       "hints": [
         "faces",
         "group",
@@ -231,7 +231,7 @@
       "cover": "golden-hour.jpg",
       "minVideos": 8,
       "maxVideos": 20,
-      "premium": true,
+      "premium": false,
       "hints": [
         "golden",
         "wide",
