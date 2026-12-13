@@ -2,6 +2,158 @@
   "version": 1,
   "templates": [
     {
+      "id": "summer-mode",
+      "title": "Summer Mode",
+      "category": "travel",
+      "song": {
+        "file": "summer-mode.mp3",
+        "title": "Summer Mode",
+        "hosted": "pages"
+      },
+      "musicStart": 72.0,
+      "length": 30,
+      "preview": "summer-mode.mp4",
+      "cover": "summer-mode.jpg",
+      "minVideos": 6,
+      "maxVideos": 20,
+      "premium": false,
+      "hints": [
+        "wide",
+        "motion",
+        "faces"
+      ],
+      "text": "Summer Mode",
+      "recipe": {
+        "seed": 9909,
+        "preset": "Enerji",
+        "look": "Canlı",
+        "rhythm": "Groove",
+        "motionTemplates": [
+          "pop-title",
+          "sparkles",
+          "outro-wave"
+        ],
+        "fade": true
+      }
+    },
+    {
+      "id": "best-days",
+      "title": "Best Days",
+      "category": "party",
+      "song": {
+        "file": "best-days.mp3",
+        "title": "Best Days",
+        "hosted": "pages"
+      },
+      "musicStart": 52.8,
+      "length": 30,
+      "preview": "best-days.mp4",
+      "cover": "best-days.jpg",
+      "minVideos": 6,
+      "maxVideos": 20,
+      "premium": false,
+      "hints": [
+        "group",
+        "faces",
+        "motion"
+      ],
+      "text": "Best Days",
+      "recipe": {
+        "seed": 1212,
+        "preset": "Klip",
+        "look": "Altın Saat",
+        "rhythm": "Enerjik",
+        "motionTemplates": [
+          "intro-card",
+          "star-pop",
+          "confetti"
+        ],
+        "fade": true
+      }
+    },
+    {
+      "id": "main-character",
+      "title": "Main Character",
+      "category": "music",
+      "song": {
+        "file": "main-character.mp3",
+        "title": "Main Character",
+        "hosted": "pages"
+      },
+      "musicStart": 74.0,
+      "length": 30,
+      "preview": "main-character.mp4",
+      "cover": "main-character.jpg",
+      "minVideos": 6,
+      "maxVideos": 20,
+      "premium": true,
+      "hints": [
+        "faces",
+        "motion",
+        "details"
+      ],
+      "text": "Main Character",
+      "recipe": {
+        "seed": 1313,
+        "preset": "Sinematik",
+        "look": "Canlı",
+        "intensity": "Maksimum",
+        "rhythm": "Enerjik",
+        "halfBeats": [
+          2,
+          2,
+          1,
+          1,
+          2,
+          2,
+          1,
+          1,
+          4
+        ],
+        "motionTemplates": [
+          "neon-title",
+          "flash-frame",
+          "beat-ring"
+        ],
+        "fade": true
+      }
+    },
+    {
+      "id": "little-moments",
+      "title": "Little Moments",
+      "category": "family",
+      "song": {
+        "file": "little-moments.mp3",
+        "title": "Little Moments",
+        "hosted": "pages"
+      },
+      "musicStart": 35.8,
+      "length": 30,
+      "preview": "little-moments.mp4",
+      "cover": "little-moments.jpg",
+      "minVideos": 6,
+      "maxVideos": 20,
+      "premium": true,
+      "hints": [
+        "faces",
+        "details",
+        "group"
+      ],
+      "text": "Little Moments",
+      "recipe": {
+        "seed": 1414,
+        "preset": "Altın Saat",
+        "look": "Altın Saat",
+        "rhythm": "Sinematik",
+        "motionTemplates": [
+          "intro-card",
+          "hearts",
+          "outro-wave"
+        ],
+        "fade": true
+      }
+    },
+    {
       "id": "glitch-city",
       "title": "Glitch City",
       "category": "experimental",
